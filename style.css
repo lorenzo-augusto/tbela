@@ -1,0 +1,136 @@
+    
+table{
+      width: 100%;
+}
+h2{
+    margin: 0;
+}
+
+.verde{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #b3d76a;
+}
+
+.laranja{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #f5c95e;
+}
+
+.amarelo{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #efe55b;
+}
+
+.rosa{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #f2b0b0;
+}
+
+.azul_marinho{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #a2c6d2;
+}
+
+.verde_escuro{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #66c4bc;
+}
+
+.ciano{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #a7dff3   ;
+}
+
+.azul{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #67afde;
+}
+
+.azul2{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #97d7e1;
+}
+
+.rosa2{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+    background-color: #e2bdd8;
+}
+
+.vazio{
+    height: 5vh;
+}
+
+.verde,
+.laranja,
+.amarelo,
+.rosa,
+.azul_marinho,
+.verde_escuro,
+.ciano,
+.azul,
+.azul2,
+.rosa2{
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.verde:hover,
+.laranja:hover,
+.amarelo:hover,
+.rosa:hover,
+.azul_marinho:hover,
+.verde_escuro:hover,
+.ciano:hover,
+.azul:hover,
+.azul2:hover,
+.rosa2:hover{
+    transform: scale(1.15);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+
+.legenda{
+    width: 18px;
+    height: 17px;
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+.vazio2 {
+
+height: 8vh;
+}
+
+.puxaDireita {
+    text-align: right;
+}
+
+#legendaSeparador{
+    height: 3.5vh;
+}
+
+.elemento{
+    height: 5%;
+    width: 8vh;
+    border: 3px solid black;
+}
